@@ -1,0 +1,55 @@
+body {
+  height: 3000px;
+}
+/* Применено свойство position: static, что соответствует стандартному позиционированию элементов */
+.block-static {
+  width: 200px;
+  height: 100px;
+  position: static;
+  background-color: lightblue;
+  margin-bottom: 10px;
+}
+/* Применено свойство position: relative, что позволяет смещать элемент относительно его обычного положения */
+.block-relative {
+  width: 200px;
+  height: 100px;
+  position: relative;
+  top: 50px;
+  left: 70px;
+  background-color: lightcoral;
+}
+/* Применено свойство position: relative, чтобы сделать контейнер позиционированным предком для абсолютных элементов */
+.container {
+  position: relative;
+}
+/* Применено свойство position: absolute, что позволяет позиционировать элемент относительно ближайшего позиционированного предка */
+.block-absolute {
+  width: 150px;
+  height: 80px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: lightgreen;
+}
+/* Применено свойство position: fixed, что позволяет позиционировать элемент относительно окна браузера */
+.block-fixed {
+  width: 200px;
+  height: 100px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: lightyellow;
+}
+/* Применено свойство position: sticky, что позволяет элементу "прилипать" к указанной позиции при прокрутке */
+h1 {
+    position: sticky;
+    top: 10px;
+    text-align: center;
+    margin: 0;
+}
+
+h2 {
+    position: sticky;
+    top: 67px;
+    text-align: center;
+}
